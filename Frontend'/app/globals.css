@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 211 45% 98%;
+    --foreground: 221 39% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 221 39% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 221 39% 15%;
+
+    --primary: 206 86% 40%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 201 34% 92%;
+    --secondary-foreground: 220 30% 24%;
+
+    --muted: 204 30% 95%;
+    --muted-foreground: 215 17% 45%;
+
+    --accent: 189 46% 91%;
+    --accent-foreground: 219 36% 20%;
+
+    --destructive: 0 78% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 87%;
+    --input: 214 32% 87%;
+    --ring: 206 86% 40%;
+
+    --radius: 0.95rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    @apply h-full;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    background-image:
+      radial-gradient(circle at 8% 8%, rgba(13, 148, 136, 0.09) 0%, rgba(13, 148, 136, 0) 35%),
+      radial-gradient(circle at 90% 0%, rgba(2, 132, 199, 0.16) 0%, rgba(2, 132, 199, 0) 38%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(244, 248, 252, 0.92));
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.2);
+  }
+}

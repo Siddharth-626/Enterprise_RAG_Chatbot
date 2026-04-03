@@ -1,0 +1,15 @@
+# Root-level virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+**/__pycache__/
+**/*.py[cod]
+
+# Local env files (keep examples)
+**/.env
+
+# OS files
+.DS_Store
+Thumbs.db

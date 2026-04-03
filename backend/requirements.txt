@@ -1,0 +1,39 @@
+# ─── Framework ───
+fastapi>=0.115
+uvicorn[standard]>=0.34
+python-multipart>=0.0.20
+
+# ─── Pydantic ───
+pydantic>=2.10
+pydantic-settings>=2.7
+
+# ─── LLM / Embedding ───
+openai>=1.58
+sentence-transformers>=3.3
+tiktoken>=0.8
+
+# ─── Vector DB ───
+pinecone>=5.4
+
+# ─── BM25 keyword search ───
+rank-bm25>=0.2.2
+
+# ─── Document parsing ───
+PyPDF2>=3.0
+python-docx>=1.1
+markdown>=3.7
+
+# ─── Cache ───
+redis>=5.2
+
+# ─── Utilities ───
+python-dotenv>=1.0
+httpx>=0.28
+uuid6>=2024.7
+
+# ─── Testing ───
+pytest>=8.3
+pytest-asyncio>=0.24
+
+# ─── Logging ───
+structlog>=24.4
